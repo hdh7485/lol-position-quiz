@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="나에게 맞는 LOL 포지션은? 탑, 정글, 미드, 원딜, 서폿 중 당신의 롤 포지션을 찾아보세요!">
+    <meta name="keywords" content="LOL, 리그오브레전드, 롤, 포지션 테스트, 탑, 정글, 미드, 원딜, 서폿, 롤 포지션 추천">
+    <meta property="og:title" content="나의 LOL 포지션은? 🎮">
+    <meta property="og:description" content="12개 질문으로 알아보는 나에게 딱 맞는 롤 포지션!">
+    <meta property="og:type" content="website">
+    <title>나의 LOL 포지션은? 🎮 | 롤 포지션 테스트</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5473168023476210"
+         crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 나의 LOL 포지션은? 🎮</h1>
+            <p class="subtitle">소환사여, 당신의 진정한 포지션을 찾으세요</p>
+        </header>
+
+        <!-- Ad Space Top -->
+        <div class="ad-space">
+            <!-- Google AdSense Display Ad -->
+            <!-- 
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-5473168023476210"
+                 data-ad-slot="YYYYYYYYYY"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            -->
+        </div>
+
+        <div id="quiz-container">
+            <div id="start-screen" class="screen active">
+                <div class="start-content">
+                    <div class="position-showcase">
+                        <span class="position-icon">🛡️</span>
+                        <span class="position-icon">🌲</span>
+                        <span class="position-icon">⚔️</span>
+                        <span class="position-icon">🏹</span>
+                        <span class="position-icon">💚</span>
+                    </div>
+                    <h2>당신에게 어울리는 포지션은?</h2>
+                    <p>탑 🛡️ 정글 🌲 미드 ⚔️ 원딜 🏹 서폿 💚</p>
+                    <p class="challenge">✨ 12개의 질문으로 알아보는 나의 메인 포지션 ✨</p>
+                    <button onclick="startQuiz()" class="btn-start">테스트 시작</button>
+                </div>
+            </div>
+
+            <div id="quiz-screen" class="screen">
+                <div class="progress-bar">
+                    <div id="progress" class="progress-fill"></div>
+                </div>
+                <div class="question-number" id="question-number">질문 1 / 12</div>
+                
+                <div class="question-container">
+                    <h2 id="question-text" class="question-text"></h2>
+                    <div id="options-container" class="options-container"></div>
+                </div>
+            </div>
+
+            <div id="result-screen" class="screen">
+                <div class="result-content">
+                    <h2 id="result-title">당신의 메인 포지션은...</h2>
+                    <div class="position-result">
+                        <div class="position-badge" id="position-badge"></div>
+                        <h3 id="position-name" class="position-name"></h3>
+                        <p class="position-eng" id="position-eng"></p>
+                    </div>
+                    <p id="position-description" class="position-description"></p>
+                    <div class="position-traits" id="position-traits"></div>
+                    <div class="recommended-champions" id="recommended-champions"></div>
+                    
+                    <div class="share-buttons">
+                        <button onclick="shareTwitter()" class="btn-share twitter">Twitter 공유</button>
+                        <button onclick="copyLink()" class="btn-share copy">링크 복사</button>
+                    </div>
+                    
+                    <button onclick="restartQuiz()" class="btn-restart">다시 테스트</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ad Space Bottom -->
+        <div class="ad-space">
+            <!-- Google AdSense Display Ad -->
+            <!-- 
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="ca-pub-5473168023476210"
+                 data-ad-slot="ZZZZZZZZZZ"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+            <script>
+                 (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            -->
+        </div>
+
+        <footer>
+            <p>Made with 🎮 for League of Legends players | © 2026</p>
+            <p class="disclaimer">League of Legends is © Riot Games, Inc.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
